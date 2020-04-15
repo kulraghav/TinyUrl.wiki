@@ -11,3 +11,14 @@
 
 * index on hash
 * index on user_id
+
+## users
+| column name     | data type |                   details |
+|-----------------|-----------|--------------------------:|
+| user_id         | integer   |     not null, primary key |
+| name            | varchar   |                  not null |
+| email           | varchar   | not null, indexed, unique |
+| last_login      | datetime  |                  not null |
+
+* index on user_id
+* index on email
